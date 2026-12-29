@@ -1,0 +1,7 @@
+streamlit>=1.38,<2
+langchain-core>=0.3,<2
+langchain-groq>=0.2,<1
+duckduckgo-search>=6.2,<8
+trafilatura>=1.12,<3
+python-dotenv>=1.0,<2
+pytest>=8,<9
